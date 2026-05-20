@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "280443016478",
+    "project_id": "fypmanagementsystem-130b8",
+    "storage_bucket": "fypmanagementsystem-130b8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:280443016478:android:059390d9ee2e722604650f",
+        "android_client_info": {
+          "package_name": "com.musawir"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB67Bl_Td5RI949-WDEA0hVqx3b-FUIHvw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
